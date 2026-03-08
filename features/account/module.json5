@@ -1,0 +1,11 @@
+{
+  "module": {
+    "name": "account",
+    "type": "har",
+    "srcPath": "./src/main/cangjie",
+    "deviceTypes": [
+      "default",
+      "tablet"
+    ]
+  }
+}

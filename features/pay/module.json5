@@ -1,0 +1,11 @@
+{
+  "module": {
+    "name": "pay",
+    "type": "har",
+    "srcPath": "./src/main/cangjie",
+    "deviceTypes": [
+      "default",
+      "tablet"
+    ]
+  }
+}

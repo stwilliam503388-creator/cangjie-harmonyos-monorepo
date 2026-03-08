@@ -1,0 +1,26 @@
+# TravelSolutionDemo (Java/ArkTS version)
+TravelSolutionDemo/
+TravelSolutionDemo.zip
+
+# Build artifacts
+build/
+dist/
+*.hap
+*.app
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*~
