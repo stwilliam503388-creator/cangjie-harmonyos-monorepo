@@ -1,0 +1,68 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "仓颉儿童教育"
+    },
+    {
+      "name": "module_name_calculator",
+      "value": "计算验证"
+    },
+    {
+      "name": "module_name_canvas",
+      "value": "练字板"
+    },
+    {
+      "name": "module_name_screentime",
+      "value": "防沉迷"
+    },
+    {
+      "name": "module_name_gochess",
+      "value": "围棋"
+    },
+    {
+      "name": "module_name_puzzle",
+      "value": "七巧板"
+    },
+    {
+      "name": "module_name_drawing",
+      "value": "绘画板"
+    },
+    {
+      "name": "module_name_poetry",
+      "value": "古诗文"
+    },
+    {
+      "name": "module_name_shapes",
+      "value": "几何图形"
+    },
+    {
+      "name": "module_name_sliding",
+      "value": "华容道"
+    },
+    {
+      "name": "module_name_datamonitor",
+      "value": "流量监控"
+    },
+    {
+      "name": "module_name_location",
+      "value": "定位追踪"
+    },
+    {
+      "name": "module_name_flashcards",
+      "value": "词语卡片"
+    },
+    {
+      "name": "module_name_distance",
+      "value": "距离报警"
+    },
+    {
+      "name": "module_name_schulte",
+      "value": "舒尔特方格"
+    },
+    {
+      "name": "module_name_dice",
+      "value": "投掷骰子"
+    }
+  ]
+}
