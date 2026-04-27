@@ -1,0 +1,160 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "SportsHealth"
+    },
+    {
+      "name": "tab_home",
+      "value": "首页"
+    },
+    {
+      "name": "tab_run",
+      "value": "跑步"
+    },
+    {
+      "name": "tab_find",
+      "value": "发现"
+    },
+    {
+      "name": "tab_shop",
+      "value": "商城"
+    },
+    {
+      "name": "tab_mine",
+      "value": "我的"
+    },
+    {
+      "name": "shop_title",
+      "value": "减脂商城"
+    },
+    {
+      "name": "find_follow",
+      "value": "关注"
+    },
+    {
+      "name": "find_recommend",
+      "value": "推荐"
+    },
+    {
+      "name": "find_activity",
+      "value": "活动"
+    },
+    {
+      "name": "find_knowledge",
+      "value": "涨知识"
+    },
+    {
+      "name": "btn_follow",
+      "value": "关注"
+    },
+    {
+      "name": "steps_total",
+      "value": "累计步数"
+    },
+    {
+      "name": "permission_activity_motion_reason",
+      "value": "用于读取计步传感器数据，展示运动步数与运动相关统计。"
+    },
+    {
+      "name": "permission_access_bluetooth_reason",
+      "value": "用于搜索并连接蓝牙设备，完成设备添加与数据同步。"
+    },
+    {
+      "name": "permission_keep_background_running_reason",
+      "value": "用于在后台持续进行运动数据采集与设备连接，保证关键功能稳定运行。"
+    },
+    {
+      "name": "mine_personal_data",
+      "value": "我的设备"
+    },
+    {
+      "name": "mine_check_updates",
+      "value": "检查更新"
+    },
+    {
+      "name": "user_policy_about",
+      "value": "用户协议"
+    },
+    {
+      "name": "set_about",
+      "value": "设置"
+    },
+    {
+      "name": "personal_policy_about",
+      "value": "隐私政策"
+    },
+    {
+      "name": "mine_about",
+      "value": "关于"
+    },
+    {
+      "name": "permission_about",
+      "value": "权限设置"
+    },
+    {
+      "name": "new_about",
+      "value": "推送消息设置"
+    },
+    {
+      "name": "new_ask_about",
+      "value": "消息与客服"
+    },
+    {
+      "name": "cache_about",
+      "value": "缓存清除"
+    },
+    {
+      "name": "opinion_about",
+      "value": "意见反馈"
+    },
+    {
+      "name": "health_report",
+      "value": "健康报告"
+    },
+    {
+      "name": "heart_monitoring",
+      "value": "心率监测"
+    },
+    {
+      "name": "set_count_danger",
+      "value": "安全中心"
+    },
+    {
+      "name": "third_about",
+      "value": "第三方共享信息清单"
+    },
+    {
+      "name": "count_style",
+      "value": "账号模式"
+    },
+    {
+      "name": "user_personal_style",
+      "value": "用户隐私数据清单"
+    },
+    {
+      "name": "lanyan_style",
+      "value": "连接蓝牙"
+    },
+    {
+      "name": "back_count_style",
+      "value": "退出"
+    },
+    {
+      "name": "Helvetica",
+      "value": "Helvetica"
+    },
+    {
+      "name": "PingFangSC_Regular",
+      "value": "PingFangSC-Regular"
+    }
+  ]
+}

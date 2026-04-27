@@ -1,0 +1,26 @@
+/node_modules
+/oh_modules
+/local.properties
+/build-profile.json5
+/build.log
+/nul
+/.idea
+**/build
+/.hvigor
+.cxx
+/.clangd
+/.clang-format
+/.clang-tidy
+**/.test
+/.appanalyzer
+/.agents/
+/skills/
+**/cj_res
+**/*.cj.macrocall
+**/ability_mainability_entry.cj
+**/module_**_entry.cj
+**/IDL_Dependencies_List~
+**/build-script-cache
+
+# UI automation outputs (generated)
+/ui_capture_output*/
