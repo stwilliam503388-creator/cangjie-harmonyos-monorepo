@@ -1,0 +1,53 @@
+{
+  "name": "Smoke - All Tabs + Common Routes",
+  "description": "Basic navigation smoke: switch 5 tabs, enter My Devices -> Add Device -> back, open Mine list routes, open Settings -> web pages.",
+  "steps": [
+    {"action": "wait", "seconds": 2},
+
+    {"action": "click", "target": {"text": "跑步"}},
+    {"action": "wait", "seconds": 1},
+    {"action": "click", "target": {"text": "发现"}},
+    {"action": "wait", "seconds": 1},
+    {"action": "click", "target": {"text": "商城"}},
+    {"action": "wait", "seconds": 1},
+    {"action": "click", "target": {"text": "我的"}},
+    {"action": "wait", "seconds": 1},
+    {"action": "click", "target": {"text": "首页"}},
+    {"action": "wait", "seconds": 1},
+
+    {"action": "click", "target": {"text": "我的设备"}},
+    {"action": "wait", "seconds": 2},
+    {"action": "try_click", "target": {"text": "添加设备"}},
+    {"action": "wait", "seconds": 2},
+    {"action": "back"},
+    {"action": "wait", "seconds": 1},
+    {"action": "back"},
+    {"action": "wait", "seconds": 1},
+
+    {"action": "click", "target": {"text": "我的"}},
+    {"action": "wait", "seconds": 1},
+    {"action": "try_click", "target": {"text": "检查更新"}},
+    {"action": "wait", "seconds": 1},
+    {"action": "back"},
+
+    {"action": "try_click", "target": {"text": "用户协议"}},
+    {"action": "wait", "seconds": 1},
+    {"action": "back"},
+
+    {"action": "try_click", "target": {"text": "设置"}},
+    {"action": "wait", "seconds": 1},
+    {"action": "try_click", "target": {"text": "第三方共享信息清单"}},
+    {"action": "wait", "seconds": 3},
+    {"action": "back"},
+
+    {"action": "try_click", "target": {"text": "用户隐私数据清单"}},
+    {"action": "wait", "seconds": 3},
+    {"action": "back"},
+    {"action": "back"},
+
+    {"action": "snapshot", "label": "end"}
+  ],
+  "assertions": [
+    {"type": "exists", "target": {"text": "商城"}, "message": "Tab bar should exist"}
+  ]
+}

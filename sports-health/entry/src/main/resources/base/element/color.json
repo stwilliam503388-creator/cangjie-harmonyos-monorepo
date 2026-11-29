@@ -1,0 +1,48 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "white",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "black",
+      "value": "#000000"
+    },
+    {
+      "name": "primaryBgColor",
+      "value": "#F1F3F5"
+    },
+    {
+      "name": "titleColor",
+      "value": "#182431"
+    },
+    {
+      "name": "signatureColor",
+      "value": "#66686A"
+    },
+    {
+      "name": "tabTitleColor",
+      "value": "#999999"
+    },
+    {
+      "name": "mineBgColor",
+      "value": "#EDF2F5"
+    },
+    {
+      "name": "borderColor",
+      "value": "#CCCCCC"
+    },
+    {
+      "name": "leveColor",
+      "value": "#C99411"
+    },
+    {
+      "name": "leveBgColor",
+      "value": "#D4E6F1"
+    }
+  ]
+}

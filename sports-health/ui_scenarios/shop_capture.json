@@ -1,0 +1,12 @@
+{
+  "name": "Capture Shop Tab",
+  "description": "Switch to Shop tab then capture UI",
+  "steps": [
+    {"action": "click", "target": {"text": "商城"}},
+    {"action": "wait", "seconds": 1},
+    {"action": "snapshot", "label": "shop"}
+  ],
+  "assertions": [
+    {"type": "exists", "target": {"text": "减脂商城"}, "message": "Shop title should exist"}
+  ]
+}
