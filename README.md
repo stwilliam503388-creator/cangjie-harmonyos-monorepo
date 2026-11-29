@@ -1,0 +1,1 @@
+# Cangjie & HarmonyOS Monorepo
