@@ -1,0 +1,29 @@
+{
+  "app": {
+    "signingProfiles": [],
+    "compileSdkVersion": "6.0.0(20)",
+    "compatibleSdkVersion": "6.0.0(20)",
+    "products": [
+      {
+        "name": "default",
+        "signingProfile": "default",
+        "compatibleSdkVersion": "6.0.0(20)",
+        "runtimeOS": "HarmonyOS"
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+# 仓颉儿童教育应用 - Git忽略文件
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE文件
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+
+# 构建输出
+build/
+outputs/
+.cxx/
+
+# 临时文件
+*.tmp
+*.temp
+*.log
+
+# 依赖目录
+node_modules/
+.ohpm/
+
+# DevEco Studio
+.local/
+.hw/
+
+# 系统文件
+.DS_Store
+ehthumbs.db
+Desktop.ini
